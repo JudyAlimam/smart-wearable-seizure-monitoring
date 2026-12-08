@@ -2,7 +2,14 @@
 
 A software engineering project focused on the design of an AI-enabled wearable seizure monitoring system that combines wearable sensor data, real-time monitoring, emergency alerts, seizure records, and clinical reporting within an integrated system architecture.
 
-> 
+🏆 **Best Project, 23rd Learning and Technology International Conference (Effat University, 2026)**
+
+📄 [Final report](docs/software_engineering_report.pdf) · 🖼️ [Conference poster](docs/conference_poster.pdf) · 📊 [Presentation](docs/software_engineering_presentation.pdf)
+
+The seizure-detection side of this system is backed by my [EEG Seizure Detection](https://github.com/JudyAlimam/eeg-seizure-detection) analysis (SVM: 97.8% accuracy, 98% seizure recall).
+
+---
+
 ## Project Overview
 
 The Smart Wearable Seizure Monitoring System was designed to support people with epilepsy through continuous physiological monitoring and rapid emergency response.
@@ -145,6 +152,11 @@ Complete project documentation is available in the [`docs`](docs/) directory.
 
 It includes the Software Engineering final report and project presentation covering requirements, system analysis, architecture, diagrams, risk management, and interface design.
 
+- [Final report](docs/software_engineering_report.pdf)
+- [Presentation](docs/software_engineering_presentation.pdf)
+- [Conference poster](docs/conference_poster.pdf)
+- [Business Model Canvas](docs/business_model_canvas.png)
+
 ---
 
 ## Project Status
@@ -163,4 +175,7 @@ This project was developed for **academic and educational purposes**. The propos
 
 ## Authors
 
-Developed as a Software Engineering course project at **Effat University**.
+- **Judy Al Imam**
+- **Dana Al Mounayer**
+
+Software Engineering (CS3151) course project at **Effat University**, supervised by Dr. Passent Elkafrawy.
